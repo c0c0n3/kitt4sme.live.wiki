@@ -29,11 +29,13 @@ Stress this is a work in progress, we're busy developing Adaptive Q
 you a sneak preview of the Diagnose/Compose flow: 
 
 1. Factory owner logs onto RAMP
-2. Factory owner presses the CSIC kit deploy button
-3. Manual step: enable K8s manifest in kitt4sme repo
-4. KITT4SME detects the new kit and deploys it---show this as it
+2. Factory owner interacts w/ RAMP questionnaire page to figure out
+   what kit to deploy---outcome: CSIC kit
+3. Factory owner presses the CSIC kit deploy button
+4. Manual step: enable K8s manifest in kitt4sme repo
+5. KITT4SME detects the new kit and deploys it---show this as it
    happens in the Argo CD UI
-5. Later on, the factory owner navigates to CSIC dashboard to see live
+6. Later on, the factory owner navigates to CSIC dashboard to see live
    data coming in as well as roughness prediction---see Sense/Intervene
    below.
 
